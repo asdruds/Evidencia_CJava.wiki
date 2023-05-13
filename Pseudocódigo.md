@@ -28,6 +28,9 @@ Si opcion == “a”
     Leer user
     Escribir “Crea tu contraseña”
     Leer psswrd 
+    Si Longitud de psswrd < 8
+        Escribir "La contraseña debe ser de más de 8 caractéres"
+        Leer psswrd
     Id_user_cont += 1
     info_usuario = (user, psswrd, Id_user_cont)
     usuarios[Id_user_cont] = info_usuario 
