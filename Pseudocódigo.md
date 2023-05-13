@@ -1,6 +1,6 @@
 # Pseudocódigo
 
-### No se porque se ve así el pseudocódigo :) 
+### ( No se porque se ve así el pseudocódigo ) 
 
 Inicio
 
