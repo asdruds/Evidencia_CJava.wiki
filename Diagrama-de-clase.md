@@ -48,9 +48,9 @@ Tienen de atributos
 
 Y de métodos
 
-* > Registrar(): registra un Doctor/Paciente y los agrega a la lista
-* > get(): Regresa una lista con las pacientes o doctores registrados
-* > mostrarLista(): Muestra una lista de los pacientes/doctores junto a un número que sirve de posición
+> * Registrar(): registra un Doctor/Paciente y los agrega a la lista
+> * get(): Regresa una lista con las pacientes o doctores registrados
+> * mostrarLista(): Muestra una lista de los pacientes/doctores junto a un número que sirve de posición
 
 ### La clase Cita
 
