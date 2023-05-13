@@ -1,7 +1,9 @@
 # Pseudocódigo
 
+### No se porque se ve así el pseudocódigo :) 
 
 Inicio
+
 usuarios = { } 
 id_user_cont = 0
 paciente_cont, doctor_cont, cita_cont = 0
@@ -10,13 +12,18 @@ Escribir “a) Registrarse o b) Iniciar sesión”
 Leer opcion 
 
 Si opcion != “a” && opcion != “b”
+
      Mientras opcion != “a” && opcion != “b”
+
         Escribir “Opción no válida, vuelva a ingresar”
         Leer opcion 
+
      Fin mientras
+
 Fin si
 
 Si opcion == “a”
+
     Escribir “Crea tu usuario”
     Leer user
     Escribir “Crea tu contraseña”
@@ -25,28 +32,39 @@ Si opcion == “a”
     info_usuario = (user, psswrd, Id_user_cont)
     usuarios[Id_user_cont] = info_usuario 
     Escribir “Registro exitoso”
+
 Fin si
 
 Si opcion == “b” 
+
     Escribir “Ingresa tu usuario”
     Leer usuario
     Escribir “Ingresa tu contraseña”
     Leer contraseña
     num_intentos = 0
     Mientras num_intentos < 3
+
         Si usuario not in usuarios or usuarios[usuario][1] != contraseña
+
             num_intentos += 1
             Si num_intentos < 3
+
                 Escribir “Datos incorrectos. Inténtalo de nuevo”
                 Escribir “Ingresa tu usuario”
                 Leer usuario
                 Escribir “Ingresa tu contraseña”
                 Leer contraseña
+
             Sino
+
                 Escribir “Intentos permitidos alcanzados. Inténtalo más tarde.”
+
             Fin si
+
         Sino
+
             Escribir “Bienvenido”
+
         Fin si
     Fin mientras
 Fin si
@@ -54,17 +72,25 @@ Fin si
 Escribir “a) Dar de alta paciente
               b) Dar de alta doctor
               c) Crear cita   o   d) Salir”
+
 Leer respuesta
+
 mientras respuesta != "a" y respuesta != "b" y respuesta != "c" y respuesta != "d"
     Escribir “a) Dar de alta paciente
                   b) Dar de alta doctor
                   c) Crear cita o d) Salir”
+
     Leer respuesta
+
     Si respuesta != "a" y respuesta != "b" y respuesta != "c" y respuesta != "d" entonces
         Escribir "Opción no válida"
+
     fin si
+
 fin mientras != "d"
+
     Mientras respuesta 
+
     Si respuesta == “a”
         Escribir “Ingresa nombre de paciente”
         Leer nombre
@@ -92,21 +118,35 @@ fin mientras != "d"
     Fin Si
 
     Si respuesta == “c”
-        Escribir "Ingrese la fecha de la cita (DD/MM/AAAA):"
-        Leer fecha
+       
+        Mostrar lista de pacientes
+        Escribir "Seleccione el Paciente"
+        Mostrar lista de doctores
+        Escribir "Seleccione el Doctor"
+        Escribir "Ingrese el dia DD:"
+        Leer dia
+        Escribir "Ingrese el mes MM:"
+        Leer mes
+        Escribir "Ingrese el Año AAAA:"
+        Leer Año
         Escribir "Ingrese la hora de la cita (HH:MM):"
         Leer hora
         Escribir "Ingrese el motivo de la cita:"
         Leer motivo
-        Escribir "Ingrese el ID del paciente:"
-        Leer id_paciente
-        Escribir "Ingrese el ID del doctor:"
-        Leer id_doctor
-        cita_cont += 1
-        Escribir “Cita creada con éxito”
+        
+        Si la cita con El doctor y la fecha y la hora no están ya en la lista de citas entonces 
+            cita_cont += 1
+            Escribir “Cita creada con éxito”
+        Fin Si
+
     Fin Si
+
 Fin mientras
+
 Si respuesta == “d”
+
     Escribir “Hasta luego :)”
+
 Fin Si
+
 Terminar
