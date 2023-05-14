@@ -73,15 +73,19 @@ Si opcion == “b”
 Fin si
 
 Escribir “a) Dar de alta paciente
-              b) Dar de alta doctor
-              c) Crear cita   o   d) Salir”
+          b) Dar de alta doctor
+          c) Crear cita 
+          d) Generar Archivo
+          e) Salir"
 
 Leer respuesta
 
 mientras respuesta != "a" y respuesta != "b" y respuesta != "c" y respuesta != "d"
     Escribir “a) Dar de alta paciente
-                  b) Dar de alta doctor
-                  c) Crear cita o d) Salir”
+              b) Dar de alta doctor
+              c) Crear cita 
+              d) Generar Archivo
+              e) Salir"
 
     Leer respuesta
 
@@ -90,7 +94,7 @@ mientras respuesta != "a" y respuesta != "b" y respuesta != "c" y respuesta != "
 
     fin si
 
-fin mientras != "d"
+fin mientras != "e"
 
     Mientras respuesta 
 
@@ -141,12 +145,23 @@ fin mientras != "d"
             cita_cont += 1
             Escribir “Cita creada con éxito”
         Fin Si
+    Fin Si
 
+    Si respuesta == “e”
+       
+        Acceder a lista de Pacientes
+        Escribir en documento linea por linea
+        Escribir "El archivo de pacientes ha sido generado"
+
+        Acceder a lista de Doctores
+        Escribir en documento linea por linea
+        Escribir "El archivo de doctores ha sido generado"
+    
     Fin Si
 
 Fin mientras
 
-Si respuesta == “d”
+Si respuesta == “e”
 
     Escribir “Hasta luego :)”
 
